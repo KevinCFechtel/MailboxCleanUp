@@ -3,7 +3,7 @@ module github.com/KevinCFechtel/MailboxCleanUp
 go 1.27
 
 require (
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	github.com/emersion/go-imap v1.2.1
 	github.com/emersion/go-imap-uidplus v0.0.0-20200503180755-e75854c361e9
 	github.com/robfig/cron/v3 v3.0.1
